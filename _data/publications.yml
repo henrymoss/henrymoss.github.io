@@ -52,14 +52,6 @@
 
 
 
-- title: "SABLE: Scalable Affine Bayesian Latent-space Exploration"
-  authors: "Bodin, Kreusser, Fan, Moss, Pleiss, Durrande"
-  year: 2026
-  thumbnail: /images/figures/SABLE.png
-  pdf: /files/papers/SABLE.pdf
-  under_review: true
-  arxiv: https://arxiv.org/pdf/2610.31495v1
-
 
 
 - title: "Feature Space Adaptation for Effortless Gaussian Process Flows"
@@ -90,15 +82,6 @@
 
 
 
-- title: "Acquisition Function-guided Generative for Bayesian Optimisation over Discrete Spaces"
-  authors: "Ancilli, Wednenig, Moss, Peharz"
-  year: 2026
-  thumbnail: /images/figures/AFGG.png
-  pdf: /files/papers/AFGG.pdf
-  arxiv: https://arxiv.org/abs/2610.22763
-  under_review: true
-
-
 
 - title: "Fast Bayesian Optimization Through Linear Models"
   authors: "Doumont, Moss, Hennig"
@@ -107,6 +90,16 @@
   pdf: /files/papers/fastBO.pdf
   arxiv: https://arxiv.org/pdf/2610.29580
   under_review: true
+
+
+- title: "SABLE: Scalable Affine Bayesian Latent-space Exploration"
+  authors: "Bodin, Kreusser, Fan, Moss, Pleiss, Durrande"
+  year: 2026
+  under_review: true
+  thumbnail: /images/figures/SABLE.png
+  pdf: /files/papers/SABLE.pdf
+  arxiv: https://arxiv.org/pdf/2610.31495v1
+
 
 
 
@@ -123,14 +116,6 @@
 
 
 
-- title: "LatentFlow: A General Framework for Conditioning Stochastic Processes"
-  authors: "Sharrock, Astfalck, Moss"
-  year: 2026
-  thumbnail: /images/figures/latentflow.png
-  pdf: /files/papers/latentflow.pdf
-  arxiv: https://arxiv.org/abs/2607.12922
-  under_review: true
-  code: https://github.com/FlowInference/flow-inference
 
 
 - title: "Sample-Efficient Optimisation over the Outputs of Generative Models"
@@ -140,10 +125,6 @@
   pdf: /files/papers/O3.pdf
   under_review: true
   arxiv: https://arxiv.org/abs/2509.23800
-
-
-
-
 
 
 
@@ -175,9 +156,43 @@
 
 
 
+# ---------------------------------------------------------------------- 2026 --
+
+
+- title: "LatentFlow: A General Framework for Conditioning Stochastic Processes"
+  authors: "Sharrock, Astfalck, Moss"
+  year: 2027
+  venue: "ICLR 2027"
+  thumbnail: /images/figures/latentflow.png
+  pdf: /files/papers/latentflow.pdf
+  arxiv: https://arxiv.org/abs/2607.12922
+  code: https://github.com/FlowInference/flow-inference
+
+
+
+
+- title: "Acquisition Function-guided Generative for Bayesian Optimisation over Discrete Spaces"
+  authors: "Ancilli, Wednenig, Moss, Peharz"
+  year: 2027
+  venue: "ICLR 2027"
+  thumbnail: /images/figures/AFGG.png
+  pdf: /files/papers/AFGG.pdf
+  arxiv: https://arxiv.org/abs/2610.22763
+
+
+
+
+
+
+
+
 
 
 # ---------------------------------------------------------------------- 2026 --
+
+
+
+
 
 
 
